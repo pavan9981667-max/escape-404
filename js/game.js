@@ -157,10 +157,9 @@ function shuffle(array) {
 }
 
 function prepareGame() {
-    rooms = questionBank.map((bank, index) => ({
+    rooms = questionBank.slice(0,4).map((bank, index) => ({
         title: `ROOM 0${index + 1}: ${[
             "PASSWORD VAULT",
-            "LOGIC CHAMBER",
             "CODE LABORATORY",
             "HIDDEN LIBRARY",
             "FINAL TERMINAL"

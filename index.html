@@ -1,0 +1,61 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESCAPE 404</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>ESCAPE 404</h1>
+        <p class="subtitle">BREAK THE CODE. ESCAPE THE SYSTEM.</p>
+    </header>
+
+    <div class="stats">
+        <div>TIME LEFT <span id="timer">05:00</span></div>
+        <div>LIVES <span id="lives">❤️ ❤️ ❤️</span></div>
+        <div>SCORE <span id="score">0</span></div>
+    </div>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+    <section id="game">
+        <h2 id="roomTitle"></h2>
+        <p id="story"></p>
+
+        <div class="puzzle">
+            <p id="question"></p>
+
+            <input id="answer" type="text"
+                   placeholder="Enter your answer"
+                   autocomplete="off">
+
+            <div class="buttons">
+                <button id="submit">UNLOCK DOOR</button>
+                <button id="hintButton">GET HINT</button>
+            </div>
+
+            <p id="message"></p>
+            <p id="hint"></p>
+        </div>
+    </section>
+
+    <section id="result" hidden>
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+        <button onclick="restartGame()">PLAY AGAIN</button>
+    </section>
+
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>

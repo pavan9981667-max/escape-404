@@ -1,4 +1,3 @@
-
 const questionBank = [
     [
         {
@@ -157,7 +156,7 @@ function shuffle(array) {
 }
 
 function prepareGame() {
-    rooms = questionBank.slice(0,4).map((bank, index) => ({
+    rooms = questionBank.slice(0, 4).map((bank, index) => ({
         title: `ROOM 0${index + 1}: ${[
             "PASSWORD VAULT",
             "CODE LABORATORY",
@@ -175,8 +174,10 @@ function loadRoom() {
     const question = room.questions[0];
 
     document.getElementById("roomTitle").textContent = room.title;
+
     document.getElementById("story").textContent =
         "The security system is active. Solve the challenge to proceed.";
+
     document.getElementById("question").textContent = question.q;
 
     document.getElementById("progressBar").style.width =
